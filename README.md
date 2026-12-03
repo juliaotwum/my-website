@@ -8,7 +8,7 @@ A two-page personal portfolio built with semantic HTML, an external CSS styleshe
 - `about.html` - About, education and interests page
 - `style.css` - Shared responsive styling using CSS Grid and Flexbox
 - `script.js` - Mobile navigation toggle and contact form validation
-- `assets/julia-illustration.svg` - Original illustration with descriptive alternative text
+- `julia-illustration.svg` - Original illustration with descriptive alternative text
 
 ## Run locally
 
