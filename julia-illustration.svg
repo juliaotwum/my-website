@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+  <title id="title">Student working at a laptop</title>
+  <desc id="desc">A simple pink and cream illustration of a student at a desk with a laptop, books and a plant.</desc>
+  <rect x="30" y="28" width="580" height="464" rx="42" fill="#fff0f3"/>
+  <circle cx="500" cy="120" r="58" fill="#f4dce2"/>
+  <path d="M88 405h465" stroke="#d9aeb9" stroke-width="12" stroke-linecap="round"/>
+  <rect x="130" y="340" width="370" height="22" rx="11" fill="#d9aeb9"/>
+  <path d="M190 340V230h250v110" fill="#f4dce2"/>
+  <rect x="235" y="245" width="160" height="95" rx="10" fill="#80394f"/>
+  <rect x="245" y="255" width="140" height="75" rx="5" fill="#fffaf5"/>
+  <path d="M220 340h190l-18 15H238z" fill="#a94f6b"/>
+  <circle cx="315" cy="175" r="49" fill="#9b654f"/>
+  <path d="M267 169c0-49 95-70 105-3-16-15-32-22-52-19-18 3-34 12-53 22z" fill="#493b3b"/>
+  <path d="M280 215c17 22 55 24 73 0l30 85H250z" fill="#d98ca2"/>
+  <path d="M281 234l-35 69M351 234l38 69" stroke="#9b654f" stroke-width="17" stroke-linecap="round"/>
+  <path d="M270 300h92" stroke="#80394f" stroke-width="8" stroke-linecap="round"/>
+  <rect x="105" y="300" width="48" height="40" rx="5" fill="#d98ca2"/>
+  <rect x="112" y="282" width="34" height="18" rx="4" fill="#f4dce2"/>
+  <path d="M520 340v-95M520 280c-40-8-48-40-30-58 26 2 39 24 30 58zM520 300c38-6 52-33 39-53-25 0-43 18-39 53z" fill="#7e9b79"/>
+  <path d="M495 340h52l-7 27h-38z" fill="#d98ca2"/>
+  <rect x="165" y="380" width="85" height="15" rx="7" fill="#f4dce2"/>
+  <rect x="175" y="360" width="85" height="15" rx="7" fill="#a94f6b"/>
+  <path d="M430 120h38M449 101v38" stroke="#a94f6b" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="145" cy="115" r="9" fill="#d98ca2"/>
+  <circle cx="475" cy="210" r="8" fill="#d98ca2"/>
+</svg>
