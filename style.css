@@ -551,6 +551,21 @@ textarea {
   }
 
   .nav-links {
+.profile-photo {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 6px solid white;
+    box-shadow: 0 8px 25px rgba(160, 75, 110, 0.15);
+}
+
+
+
+
+
+     
     position: absolute;
     top: calc(100% + 1px);
     right: 0;
