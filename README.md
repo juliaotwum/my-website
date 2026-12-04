@@ -29,3 +29,4 @@ Open `index.html` in a web browser. For a more realistic local development workf
 2. Contact form validation: checks the name, email address and message before showing a confirmation.
 
 The contact form is a front-end demonstration. It does not transmit or store messages because no back-end or form service is connected.
+Updated website for capstone project.
